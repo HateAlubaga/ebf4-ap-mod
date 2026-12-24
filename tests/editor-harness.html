@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>EBF4 AP Mod — тест редактора навыков</title>
+  <style>
+    html, body { margin: 0; background: #111827; }
+    #player { width: 894px; height: 500px; }
+    #player ruffle-player { display: block; width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <div id="player"></div>
+  <script>
+    window.__testLogs = [];
+    for (const level of ["log", "info", "debug", "warn", "error", "trace"]) {
+      const original = console[level].bind(console);
+      console[level] = (...args) => {
+        window.__testLogs.push({ level, text: args.map(String).join(" ") });
+        original(...args);
+      };
+    }
+  </script>
+  <script src="ruffle/ruffle.js"></script>
+  <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.RufflePlayer.config = { autoplay: true, logLevel: "warn", base: "ruffle/" };
+    const ruffle = window.RufflePlayer.newest();
+    const player = ruffle.createPlayer();
+    document.getElementById("player").appendChild(player);
+    const loading = player.ruffle().load("editor-harness/editor-harness.swf");
+  </script>
+</body>
+</html>

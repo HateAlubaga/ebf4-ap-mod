@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>EBF4 AP Mod — тест правил</title>
+  <style>
+    html, body { margin: 0; background: #111827; color: #e5e7eb; font: 14px system-ui, sans-serif; }
+    #player { width: 640px; height: 480px; margin: 20px auto; }
+    #status { max-width: 640px; margin: 0 auto; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <div id="player"></div>
+  <div id="status">Загрузка Ruffle…</div>
+  <script>
+    window.__testLogs = [];
+    for (const level of ["log", "info", "debug", "warn", "error", "trace"]) {
+      const original = console[level].bind(console);
+      console[level] = (...args) => {
+        window.__testLogs.push({ level, text: args.map(String).join(" ") });
+        original(...args);
+      };
+    }
+  </script>
+  <script src="ruffle/ruffle.js"></script>
+  <script>
+    window.RufflePlayer = window.RufflePlayer || {};
+    window.RufflePlayer.config = { autoplay: true, logLevel: "info", base: "ruffle/" };
+    const status = document.getElementById("status");
+    const ruffle = window.RufflePlayer.newest();
+    const player = ruffle.createPlayer();
+    document.getElementById("player").appendChild(player);
+    player.addEventListener("ready", () => { status.textContent = "Ruffle готов"; });
+    player.addEventListener("error", (event) => { status.textContent = "Ошибка: " + event.error; });
+    const loading = player.ruffle().load("ap-rules-test.swf");
+    if (loading && loading.then) loading.then(() => { status.textContent = "SWF загружен"; });
+    else status.textContent = "SWF запущен";
+  </script>
+</body>
+</html>

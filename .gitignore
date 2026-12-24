@@ -1,0 +1,58 @@
+# Deny everything by default; only the files listed below belong to the repository.
+# This keeps local artifacts (built SWFs, saves, screenshots, API-key scripts, game backups,
+# node_modules, decompiled game sources) out of git even if you run `git add .`.
+/*
+!/.gitignore
+!/README.md
+!/Play-AP-Mod.bat
+!/Play-Original.bat
+!/skills.csv
+!/ap-overrides.json
+!/skills-report.md
+!/docs/
+!/src/
+!/tools/
+!/tests/
+
+# src: only the 14 mod classes (10 modified game classes + 4 new ones)
+/src/*
+!/src/APConfig.as
+!/src/APRules.as
+!/src/Battle.as
+!/src/BattleMenu.as
+!/src/Main.as
+!/src/Maps.as
+!/src/Player.as
+!/src/SaveData.as
+!/src/SkillEditor.as
+!/src/SkillRegistry.as
+!/src/Spell.as
+!/src/Spells.as
+!/src/Target.as
+!/src/Tooltip.as
+
+# docs: README screenshots only
+/docs/*
+!/docs/dropdown-ru.png
+!/docs/editor-en.png
+!/docs/editor-ru.png
+
+# tools: generators, launcher, no local helper scripts
+/tools/*
+!/tools/generate_ap_config.py
+!/tools/generate_skill_registry.py
+!/tools/play_mode.ps1
+
+# tests: static checks, Ruffle pages and the editor harness sources
+/tests/*
+!/tests/verify.py
+!/tests/run_ruffle.js
+!/tests/build_harness.ps1
+!/tests/APRulesTest.as
+!/tests/ap-rules-test.html
+!/tests/ap-rules-test.swf
+!/tests/editor-harness.html
+!/tests/editor-harness/
+/tests/editor-harness/*
+!/tests/editor-harness/*.as
+!/tests/editor-harness/gen_stub.py

@@ -1,0 +1,226 @@
+id,name_en,name_ru,kind,owner,ap_cost,ap_source
+attack1,Normal Attack,Обычная Атака,player,Matt,3,explicit
+attack2,Normal Attack,Обычная Атака,player,Natalie,2,explicit
+attack3,Normal Attack,Обычная Атака,player,Lance,2,default
+attack4,Normal Attack,Обычная Атака,player,Anna,2,default
+defend,Defend,Блок,tactic,Shared,2,explicit
+swap,Switch Player,Поменяться Очередью,tactic,Shared,1,explicit
+standby,Move to Backup,Отправить в Резерв,tactic,Shared,0,explicit
+flee,Flee Battle,Сбежать,tactic,Shared,0,explicit
+skip,Skip Turn,Пропустить Ход,tactic,Shared,ALL,explicit
+tremor,Tremor,Дрожь,player,Matt,ALL,explicit
+quake,Quake,Толчок,player,Matt,1..3,pending
+cataclysm,Cataclysm,Катаклизм,player,Matt,3,explicit
+tundra,Tundra,Тундра,player,Matt,1..3,pending
+iceberg,Iceberg,Айсберг,player,Matt,3,explicit
+nettle,Nettle,Крапива,player,Matt,1..3,pending
+fume,Fume,Смрад,player,Matt,1..3,pending
+eruption,Eruption,Извержение,player,Matt,ALL,explicit
+legend,Legend,Легенда,player,Matt,3,explicit
+blade,Light Blade,Клинок Света,player,Matt,1..3,pending
+seiken,Holy Sword,Святой Меч,player,Matt,ALL,explicit
+unleash,Unleash,Высвобождение,player,Matt,2,explicit
+quickslash,Quick Slash,Быстрый Удар,player,Matt,1..3,pending
+windslash,Swift Slash,Стремительный Удар,player,Matt,3,explicit
+drain,Life Drain,Похищение Жизни,player,Matt,ALL,explicit
+temper,Temper,Закалка,player,Matt,1..3,pending
+revenge,Revenge,Месть,player,Matt,2,default
+cleaver,Cleaver,Тесак,limit,Matt,ALL,explicit
+ragnarok,Ragnarok,Рагнарёк,limit,Matt,2,explicit
+luckystar,Lucky Star,Счастливая Звезда,player,Natalie,ALL,explicit
+starshower,Star Shower,Звездопад,player,Natalie,1..3,pending
+bless,Charm,Чары,player,Natalie,1..3,pending
+fire,Fire,Огонь,player,Natalie,1,explicit
+fireball,Fireball,Огненный Шар,player,Natalie,1..3,pending
+firestorm,Firestorm,Огненный Шторм,player,Natalie,3,explicit
+thunder,Thunder,Гром,player,Natalie,1,explicit
+thunderbolt,Thunderbolt,Удар Молнии,player,Natalie,3,explicit
+thunderstorm,Thunderstorm,Гроза,player,Natalie,3,explicit
+ice,Ice,Лёд,player,Natalie,1,explicit
+iceshard,Iceshard,Ледяной Осколок,player,Natalie,3,explicit
+icestorm,Icestorm,Ледяной Шторм,player,Natalie,3,explicit
+pulse,Pulse,Импульс,player,Natalie,1..3,pending
+pulsar,Pulsar,Пульсар,player,Natalie,3,explicit
+spectrum,Spectrum,Спектр,player,Natalie,3,explicit
+shine,Shine,Сияние,player,Natalie,1..3,pending
+judgement,Judgement,Правосудие,player,Natalie,1..3,pending
+genesis,Genesis,Генезис,limit,Natalie,3,explicit
+kyun,Kyun,Кюн,limit,Natalie,3,explicit
+snipe,Snipe,Выстрел,player,Lance,3,explicit
+doubleshot,Double Shot,Двойной Выстрел,player,Lance,2,explicit
+unloadd,Unload,Шквал,player,Lance,3,explicit
+flameshot,Flame Shot,Огненный Выстрел,player,Lance,1,explicit
+flameburst,Flame Burst,Вспышка Пламени,player,Lance,3,explicit
+bullethell,Bullet Hell,Пулевой Ад,player,Lance,3,explicit
+plasma,Plasma Shot,Плазменный Выстрел,player,Lance,1,explicit
+plasmawave,Plasma Wave,Плазменная Волна,player,Lance,3,explicit
+plasmacross,Plasma Field,Плазменное Поле,player,Lance,3,explicit
+poisongas,Poison Gas,Ядовитый Газ,player,Lance,2,default
+airstrike,Air Strike,Авиаудар,player,Lance,2,default
+medipack,Medipack,Аптечка,player,Lance,3,explicit
+tankgun,Tank Guns,Пушки Танка,player,Lance,2,default
+tankcannon,Tank Cannon,Танковая Пушка,summon,Summon,1,explicit
+crush,Crush,Сокрушение,player,Lance,1..3,pending
+hyperbeam,Hyper Beam,Гиперлуч,player,Lance,2,default
+darkblast,Dark Shot,Тёмный Выстрел,player,Lance,1,explicit
+antimatter,Antimatter,Антиматерия,player,Lance,3,explicit
+nuke,Nuke,Ядерка,limit,Lance,3,explicit
+oblivion,Oblivion,Забвение,limit,Lance,3,explicit
+gust,Gust,Порыв,player,Anna,1..3,pending
+whirlwind,Whirlwind,Смерч,player,Anna,1..3,pending
+hurricane,Hurricane,Ураган,player,Anna,1..3,pending
+log,Log,Бревно,player,Anna,1,explicit
+lumber,Lumber,Древесина,player,Anna,1..3,pending
+ivy,Ivy,Плющ,player,Anna,1,explicit
+vines,Vines,Лозы,player,Anna,1..3,pending
+soularrow,Soul Arrow,Стрела Души,player,Anna,2,default
+frostarrow,Frost Arrow,Ледяная Стрела,player,Anna,2,default
+sparkarrow,Spark Arrow,Искристая Стрела,player,Anna,2,default
+aquaarrow,Aqua Arrow,Водяная Стрела,player,Anna,2,default
+piercingshot,Piercing Shot,Пронзающий Выстрел,player,Anna,1..3,pending
+comboshot,Combo Shot,Серия Выстрелов,player,Anna,3,explicit
+arrowrain,Arrow Rain,Ливень Стрел,player,Anna,4,explicit
+renew,Renew,Обновление,player,Anna,1,explicit
+remedy,Refresh,Освежение,player,Anna,3,explicit
+reflex,Reflex,Рефлекс,player,Anna,1,explicit
+motherearth,Mother Earth,Мать-Земля,limit,Anna,3,explicit
+mightyoak,Mighty Oak,Могучий Дуб,limit,Anna,3,explicit
+powermetal,Power Metal,Пауэр-Метал,player,Shared,3,explicit
+rain,Cloudburst,Ливень,player,Shared,2,default
+geyser,Geyser,Гейзер,player,Shared,1,explicit
+flood,Flood,Потоп,player,Shared,4,explicit
+spark,Spark,Искра,player,Shared,1,explicit
+bigspark,Big Spark,Большая Искра,player,Shared,3,explicit
+bubbles,Bubbles,Пузыри,player,Shared,1,explicit
+bubbleblast,Bubble Blast,Взрыв Пузырей,player,Shared,1..3,pending
+airwave,Airwave,Воздушная Волна,player,Shared,1..3,pending
+shockwave,Shockwave,Ударная Волна,player,Shared,3,explicit
+plasmacage,Plasma Cage,Плазменная Клетка,player,Shared,3,explicit
+icicles,Icicles,Сосульки,player,Shared,2,default
+blizzard,Blizzard,Метель,player,Shared,2,default
+hail,Hailstorm,Град,player,Shared,1,explicit
+toxic,Toxic,Токсин,player,Shared,2,default
+bamboo,Bamboo Trap,Бамбуковая Ловушка,player,Shared,2,default
+acid,Acid,Кислота,player,Shared,2,default
+sawblade,Sawblade,Пила,player,Shared,2,default
+sawblades,Triple Sawblades,Тройные Пилы,player,Shared,3,explicit
+sanddune,Sand Dune,Дюна,player,Shared,2,default
+gaiaglow,Gaia Seed,Семя Геи,player,Shared,1..3,pending
+gaiabloom,Gaia Bloom,Цветение Геи,player,Shared,1..3,pending
+gaiablossom,Gaia Blossom,Соцветие Геи,player,Shared,1..3,pending
+firespin,Fire Spin,Огненный Вихрь,player,Shared,2,default
+hellfire,Hellfire,Адское Пламя,player,Shared,3,explicit
+blast,Blast,Взрыв,player,Shared,2,default
+bigblast,Big Blast,Большой Взрыв,player,Shared,3,explicit
+holyfire,Holy Fire,Святое Пламя,player,Shared,3,explicit
+talisman,Talisman Seal,Печать Талисмана,player,Shared,2,default
+darkflare,Dark Flare,Тёмная Вспышка,player,Shared,2,default
+fright,Fright,Испуг,player,Shared,1..3,pending
+screamer,Screamer,Крикун,player,Shared,1..3,pending
+sacrifice,Sacrifice,Жертва,player,Shared,3,explicit
+heal,Heal,Лечение,player,Shared,1,explicit
+healmore,Heal More,Лечение+,player,Shared,3,explicit
+revive,Revive,Оживление,player,Shared,3,explicit
+purify,Purify,Очищение,player,Shared,2,default
+cleanse,Cleanse,Очистка,player,Shared,2,default
+lockon,Lock On,Захват Цели,player,Shared,1,explicit
+guardian,Guardian,Страж,player,Shared,3,explicit
+protect,Protect,Оберег,player,Shared,3,explicit
+barrier,Barrier,Барьер,player,Shared,3,explicit
+syphon,Syphon,Немота,player,Shared,3,explicit
+dispel,Dispel,Рассеивание,player,Shared,2,default
+flare,Solar Flare,Солнечная Вспышка,player,Shared,1..3,pending
+bind,Bind,Оковы,player,Shared,1..3,pending
+debilitate,Debilitate,Изнурение,player,Shared,2,default
+berserk,Berserk,Берсерк,player,Shared,0,explicit
+teradrill,Giga Drill,Гига-Бур,player,Shared,3,explicit
+abzero,Absolute Zero,Абсолютный Ноль,limit,Shared,3,explicit
+tsunami,Tsunami,Цунами,limit,Shared,2,explicit
+supernova,Supernova,Сверхновая,limit,Shared,3,explicit
+deathmetal,Death Metal,Дэт-Метал,limit,Shared,3,explicit
+annihilate,Annihilate,Аннигиляция,limit,Shared,3,explicit
+criticalshot,Power Blast,Мощный Взрыв,limit,Shared,2,explicit
+ion,Ion Cannon,Ионная Пушка,limit,Shared,3,explicit
+blackhole,Black Hole,Чёрная Дыра,limit,Shared,3,explicit
+rapture,Rapture,Вознесение,limit,Shared,3,explicit
+scanbot,Scanbot,Сканбот,summon,Summon,1,explicit
+bombslime,Sludge Slime,Грязевой Слизень,summon,Summon,1,explicit
+catsword,NoLegs,БезЛап,summon,Summon,1,explicit
+frienddog,Friend Dog,Дружелюбный Пёс,summon,Summon,1,explicit
+coalbat,Coal Bat,Угольный Нетопырь,summon,Summon,1,explicit
+icesprite,Frost Sprite,Дух Инея,summon,Summon,1,explicit
+narwhal,Narwhal,Нарвал,summon,Summon,1,explicit
+cactus,Mad Cactus,Бешеный Кактус,summon,Summon,1,explicit
+cacti,Cacti,Кактусы,summon,Summon,1,explicit
+slimebunny,Slime Bunny,Слизнекролик,summon,Summon,1,explicit
+ancientmonolith,Ancient Monolith,Древний Монолит,summon,Summon,1,explicit
+squid,Giant Squid,Гигантский Кальмар,summon,Summon,1,explicit
+elemental,Thunder Elemental,Элементаль Грома,summon,Summon,1,explicit
+mammothstomp,Wooly Mammoth,Шерстистый Мамонт,summon,Summon,1,explicit
+mammothslam,Wooly Mammoth,Шерстистый Мамонт,summon,Summon,1,explicit
+beholder,Beholder,Созерцатель,summon,Summon,1,explicit
+bear,Chimera Bear,Медведь-Химера,summon,Summon,1,explicit
+kittenkart,Kitten Fort,Форт Котят,summon,Summon,1,explicit
+evilworm,Evil Worm,Злой Червь,summon,Summon,1,explicit
+wraith,Frost Wraith,Ледяной Призрак,summon,Summon,1,explicit
+dragon,Red Dragon,Красный Дракон,summon,Summon,1,explicit
+dragon2,Gold Dragon,Золотой Дракон,summon,Summon,1,explicit
+idols,Gem Idol,Идол Самоцветов,summon,Summon,1,explicit
+praetorian,Praetorian,Преторианец,summon,Summon,1,explicit
+protector,Protector,Покровитель,summon,Summon,1,explicit
+cosmicmonolith,Cosmic Monolith,Космический Монолит,summon,Summon,1,explicit
+ember,Ember,Уголёк,enemy,Enemy,2,default
+dragonflame,Dragon Flame,Драконье Пламя,enemy,Enemy,2,default
+fireblast,Fire Blast,Огненный Взрыв,enemy,Enemy,2,default
+firecrystals,Fire Crystals,Огненные Кристаллы,summon,Summon,1,explicit
+ash,Ash,Пепел,enemy,Enemy,2,default
+bluebolt,Blue Bolt,Синий Разряд,enemy,Enemy,2,default
+thunderblast,Thunder Blast,Громовой Взрыв,enemy,Enemy,2,default
+thunderballs,Thunder Orbs,Сферы Грома,enemy,Enemy,2,default
+snowblast,Snow Blast,Снежный Взрыв,summon,Summon,1,explicit
+freeze,Deep Freeze,Глубокая Заморозка,enemy,Enemy,2,default
+frost,Frost,Иней,enemy,Enemy,2,default
+icespike,Ice Spike,Ледяной Шип,summon,Summon,1,explicit
+snow,Snow,Снег,summon,Summon,1,explicit
+rockfall,Rock Fall,Камнепад,enemy,Enemy,2,default
+stonefist,Stone Fist,Каменный Кулак,enemy,Enemy,2,default
+mushrooms,Mushrooms,Грибы,enemy,Enemy,2,default
+thedead,The Dead,Мертвецы,summon,Summon,1,explicit
+darkeyes,Tartarus,Бездна Тартара,summon,Summon,1,explicit
+tentacles,Tentacles,Щупальца,enemy,Enemy,2,default
+wormgrind,Sand Worm,Песчаный Червь,summon,Summon,1,explicit
+wormtail,Sand Tail,Песчаный Хвост,enemy,Enemy,2,default
+plantspikes,Thorny Vine,Колючая Лоза,enemy,Enemy,2,default
+plantspikes2,Thorny Vines,Колючие Лозы,summon,Summon,1,explicit
+razorleaf,Razor Leaf,Режущий Лист,enemy,Enemy,2,default
+poisoncloud,Poison Cloud,Ядовитое Облако,enemy,Enemy,2,default
+minimissiles,Mini Missiles,Мини-Ракеты,summon,Summon,1,explicit
+bulbsplash,Bulb Splash,Всплеск Бутона,enemy,Enemy,2,default
+glitter,Glitter,Блёстки,enemy,Enemy,2,default
+death,Grim Reaper,Мрачный Жнец,summon,Summon,1,explicit
+deathspike,Death Spike,Шип Смерти,enemy,Enemy,2,default
+evilspikes,Evil Spikes,Злые Шипы,enemy,Enemy,2,default
+blackspikes,Dark Spikes,Тёмные Шипы,enemy,Enemy,2,default
+haunt,Haunt,Морок,enemy,Enemy,2,default
+bones,Bones,Кости,enemy,Enemy,2,default
+ink,Ink Blob,Клякса,enemy,Enemy,2,default
+bulbblast,Bulb Blast,Взрыв Бутона,summon,Summon,1,explicit
+spears,Clay Spears,Глиняные Копья,enemy,Enemy,2,default
+slowdown,Slow Down,Замедление,summon,Summon,1,explicit
+speedup,Speed Up,Скорость+,summon,Summon,1,explicit
+godtentacles,Gold Tentacles,Золотые Щупальца,enemy,Enemy,2,default
+godblades,Hell Blades,Адские Клинки,enemy,Enemy,2,default
+greenbush,Green Bush,Зелёный Куст,summon,Summon,1,explicit
+eyeguy,Ancient Eye,Древний Глаз,summon,Summon,1,explicit
+jack,Jack,Джек,summon,Summon,1,explicit
+heasy,Heasy,Хизи,summon,Summon,1,explicit
+rafflesia,Rafflesia,Раффлезия,summon,Summon,1,explicit
+glitch,??.@'¬?]-?e??255,??.@'¬?]-?e??255,summon,Summon,1,explicit
+diamondgolem,Diamond Golem,Алмазный Голем,summon,Summon,1,explicit
+gunslinger,Gunslinger,Стрелок,summon,Summon,1,explicit
+hydratail,Zombie Hydra,Гидра-Зомби,summon,Summon,1,explicit
+radar,5G Signal,Сигнал 5G,summon,Summon,1,explicit
+plantspikes3,Monster Vines,Чудовищные Лозы,player,Shared,1..3,pending
+musicalblast,Phyrnna's Blessing,Благословение Фирнны,player,Shared,3,explicit
+deathspike2,Death Spike,Шип Смерти,player,Shared,2,default
+glitchy,``¬;%/0xFF,``¬;%/0xFF,player,Shared,2,default
